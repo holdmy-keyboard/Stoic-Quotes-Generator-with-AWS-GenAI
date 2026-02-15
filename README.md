@@ -1,0 +1,1 @@
+# Stoic-Quotes-Generator-with-AWS-GenAI
